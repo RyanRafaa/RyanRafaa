@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="724" viewBox="0 0 1000 724" role="img" aria-labelledby="stack-title stack-desc" xml:lang="en" data-profile-motion="1">
+<defs id="profile-motion-defs"><linearGradient id="motion-trail"><stop offset="0" stop-color="#00BFBF" stop-opacity="0" /><stop offset=".55" stop-color="#00BFBF" stop-opacity="0.55" /><stop offset=".85" stop-color="#7DE9E9" stop-opacity="1" /><stop offset="1" stop-color="#00BFBF" stop-opacity="0" /></linearGradient><style>@media (prefers-reduced-motion: reduce) { .profile-motion { display: none; } }</style><clipPath id="motion-clip-0"><rect x="1" y="1" width="998.0" height="722.0" rx="11" /></clipPath></defs><title id="stack-title">Technology stack / Ryan Rafael</title>
+<desc id="stack-desc">A stack to build, integrate and ship. TypeScript, JavaScript, SQL, Python, Java; React, Next.js, Vue.js, Angular, Vite, Tailwind, Expo, Electron; Node.js, NestJS, Express, Elysia, REST APIs, OpenAPI/Swagger, WebSockets, BullMQ; PostgreSQL, MySQL, Prisma, Redis, AWS EC2, AWS S3, Docker, JWT, Authentication, Encryption; Git, GitHub Actions, Jest, Playwright, Jira, Figma, Linux, WSL</desc>
+<defs><linearGradient id="stack-heading"><stop stop-color="#E6FFFF" /><stop offset=".5" stop-color="#00BFBF" /><stop offset="1" stop-color="#B9A1FF" /></linearGradient>
+<style>@media(prefers-reduced-motion:reduce){.stack-moving{display:none}}</style></defs>
+<rect x=".5" y=".5" width="999" height="723" rx="12" fill="#11131B" stroke="#263246" />
+<text x="30" y="42" fill="url(#stack-heading)" font-family="Consolas,monospace" font-size="26" font-weight="700">From interface to infrastructure.</text>
+<text x="30" y="69" fill="#8B98A8" font-family="Consolas,monospace" font-size="13" font-weight="500">A stack to build, integrate and ship.</text>
+<path d="M30 88H970" stroke="#263246" />
+<defs><linearGradient id="category-0"><stop stop-color="#00BFBF" /><stop offset="1" stop-color="#E5FFFF" /></linearGradient></defs>
+<rect x="29" y="110" width="3" height="60" rx="1.5" fill="#00BFBF" opacity=".75" />
+<text x="44" y="122" fill="#00BFBF" font-family="Consolas,monospace" font-size="11" font-weight="700">01</text>
+<text x="44" y="147" fill="url(#category-0)" font-family="Consolas,monospace" font-size="13" font-weight="700">LANGUAGES</text>
+<text x="44" y="169" fill="#8B98A8" font-family="Consolas,monospace" font-size="10" font-weight="500">The foundations</text>
+<defs><linearGradient id="shine-0" gradientUnits="userSpaceOnUse" x1="205" x2="365">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-0.00s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="285" y="105" width="122" height="29" rx="7" fill="#65B6FF" fill-opacity=".045" stroke="#65B6FF" stroke-opacity=".25" />
+<text x="298" y="125" fill="#65B6FF" font-family="Consolas,monospace" font-size="16" font-weight="600">TypeScript</text>
+<text x="298" y="125" fill="url(#shine-0)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">TypeScript</text>
+<defs><linearGradient id="shine-1" gradientUnits="userSpaceOnUse" x1="336" x2="496">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-0.19s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="416" y="105" width="122" height="29" rx="7" fill="#F7DF1E" fill-opacity=".045" stroke="#F7DF1E" stroke-opacity=".25" />
+<text x="429" y="125" fill="#F7DF1E" font-family="Consolas,monospace" font-size="16" font-weight="600">JavaScript</text>
+<text x="429" y="125" fill="url(#shine-1)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">JavaScript</text>
+<defs><linearGradient id="shine-2" gradientUnits="userSpaceOnUse" x1="467" x2="627">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-0.38s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="547" y="105" width="55" height="29" rx="7" fill="#8BD8FF" fill-opacity=".045" stroke="#8BD8FF" stroke-opacity=".25" />
+<text x="560" y="125" fill="#8BD8FF" font-family="Consolas,monospace" font-size="16" font-weight="600">SQL</text>
+<text x="560" y="125" fill="url(#shine-2)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">SQL</text>
+<defs><linearGradient id="shine-3" gradientUnits="userSpaceOnUse" x1="531" x2="691">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-0.57s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="611" y="105" width="84" height="29" rx="7" fill="#FFD36A" fill-opacity=".045" stroke="#FFD36A" stroke-opacity=".25" />
+<text x="624" y="125" fill="#FFD36A" font-family="Consolas,monospace" font-size="16" font-weight="600">Python</text>
+<text x="624" y="125" fill="url(#shine-3)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Python</text>
+<defs><linearGradient id="shine-4" gradientUnits="userSpaceOnUse" x1="624" x2="784">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-0.76s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="704" y="105" width="65" height="29" rx="7" fill="#FF9C72" fill-opacity=".045" stroke="#FF9C72" stroke-opacity=".25" />
+<text x="717" y="125" fill="#FF9C72" font-family="Consolas,monospace" font-size="16" font-weight="600">Java</text>
+<text x="717" y="125" fill="url(#shine-4)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Java</text>
+<path d="M44 204H970" stroke="#263246" stroke-opacity=".65" />
+<circle cx="44" cy="204" r="2" fill="#00BFBF" class="stack-moving">
+<animate attributeName="cx" values="44;970;970" keyTimes="0;.7;1" dur="10s" begin="-0.0s" repeatCount="indefinite" />
+<animate attributeName="opacity" values="0;.7;0" dur="10s" repeatCount="indefinite" />
+</circle>
+<defs><linearGradient id="category-1"><stop stop-color="#73DCFF" /><stop offset="1" stop-color="#E5FFFF" /></linearGradient></defs>
+<rect x="29" y="230" width="3" height="60" rx="1.5" fill="#73DCFF" opacity=".75" />
+<text x="44" y="242" fill="#73DCFF" font-family="Consolas,monospace" font-size="11" font-weight="700">02</text>
+<text x="44" y="267" fill="url(#category-1)" font-family="Consolas,monospace" font-size="13" font-weight="700">FRONTEND / MOBILE</text>
+<text x="44" y="289" fill="#8B98A8" font-family="Consolas,monospace" font-size="10" font-weight="500">Web, mobile &amp; desktop</text>
+<defs><linearGradient id="shine-5" gradientUnits="userSpaceOnUse" x1="205" x2="365">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-0.95s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="285" y="225" width="74" height="29" rx="7" fill="#61DAFB" fill-opacity=".045" stroke="#61DAFB" stroke-opacity=".25" />
+<text x="298" y="245" fill="#61DAFB" font-family="Consolas,monospace" font-size="16" font-weight="600">React</text>
+<text x="298" y="245" fill="url(#shine-5)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">React</text>
+<defs><linearGradient id="shine-6" gradientUnits="userSpaceOnUse" x1="288" x2="448">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-1.14s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="368" y="225" width="94" height="29" rx="7" fill="#E6EDF3" fill-opacity=".045" stroke="#E6EDF3" stroke-opacity=".25" />
+<text x="381" y="245" fill="#E6EDF3" font-family="Consolas,monospace" font-size="16" font-weight="600">Next.js</text>
+<text x="381" y="245" fill="url(#shine-6)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Next.js</text>
+<defs><linearGradient id="shine-7" gradientUnits="userSpaceOnUse" x1="391" x2="551">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-1.33s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="471" y="225" width="84" height="29" rx="7" fill="#66D9A5" fill-opacity=".045" stroke="#66D9A5" stroke-opacity=".25" />
+<text x="484" y="245" fill="#66D9A5" font-family="Consolas,monospace" font-size="16" font-weight="600">Vue.js</text>
+<text x="484" y="245" fill="url(#shine-7)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Vue.js</text>
+<defs><linearGradient id="shine-8" gradientUnits="userSpaceOnUse" x1="484" x2="644">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-1.52s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="564" y="225" width="94" height="29" rx="7" fill="#FF83A4" fill-opacity=".045" stroke="#FF83A4" stroke-opacity=".25" />
+<text x="577" y="245" fill="#FF83A4" font-family="Consolas,monospace" font-size="16" font-weight="600">Angular</text>
+<text x="577" y="245" fill="url(#shine-8)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Angular</text>
+<defs><linearGradient id="shine-9" gradientUnits="userSpaceOnUse" x1="587" x2="747">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-1.71s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="667" y="225" width="65" height="29" rx="7" fill="#BEA2FF" fill-opacity=".045" stroke="#BEA2FF" stroke-opacity=".25" />
+<text x="680" y="245" fill="#BEA2FF" font-family="Consolas,monospace" font-size="16" font-weight="600">Vite</text>
+<text x="680" y="245" fill="url(#shine-9)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Vite</text>
+<defs><linearGradient id="shine-10" gradientUnits="userSpaceOnUse" x1="661" x2="821">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-1.90s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="741" y="225" width="103" height="29" rx="7" fill="#67E8F9" fill-opacity=".045" stroke="#67E8F9" stroke-opacity=".25" />
+<text x="754" y="245" fill="#67E8F9" font-family="Consolas,monospace" font-size="16" font-weight="600">Tailwind</text>
+<text x="754" y="245" fill="url(#shine-10)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Tailwind</text>
+<defs><linearGradient id="shine-11" gradientUnits="userSpaceOnUse" x1="773" x2="933">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-2.09s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="853" y="225" width="65" height="29" rx="7" fill="#B4C9FF" fill-opacity=".045" stroke="#B4C9FF" stroke-opacity=".25" />
+<text x="866" y="245" fill="#B4C9FF" font-family="Consolas,monospace" font-size="16" font-weight="600">Expo</text>
+<text x="866" y="245" fill="url(#shine-11)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Expo</text>
+<defs><linearGradient id="shine-12" gradientUnits="userSpaceOnUse" x1="205" x2="365">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-2.28s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="285" y="263" width="103" height="29" rx="7" fill="#A8E4ED" fill-opacity=".045" stroke="#A8E4ED" stroke-opacity=".25" />
+<text x="298" y="283" fill="#A8E4ED" font-family="Consolas,monospace" font-size="16" font-weight="600">Electron</text>
+<text x="298" y="283" fill="url(#shine-12)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Electron</text>
+<path d="M44 324H970" stroke="#263246" stroke-opacity=".65" />
+<circle cx="44" cy="324" r="2" fill="#73DCFF" class="stack-moving">
+<animate attributeName="cx" values="44;970;970" keyTimes="0;.7;1" dur="10s" begin="-1.6s" repeatCount="indefinite" />
+<animate attributeName="opacity" values="0;.7;0" dur="10s" repeatCount="indefinite" />
+</circle>
+<defs><linearGradient id="category-2"><stop stop-color="#B9A1FF" /><stop offset="1" stop-color="#E5FFFF" /></linearGradient></defs>
+<rect x="29" y="350" width="3" height="60" rx="1.5" fill="#B9A1FF" opacity=".75" />
+<text x="44" y="362" fill="#B9A1FF" font-family="Consolas,monospace" font-size="11" font-weight="700">03</text>
+<text x="44" y="387" fill="url(#category-2)" font-family="Consolas,monospace" font-size="13" font-weight="700">BACKEND / ARCHITECTURE</text>
+<text x="44" y="409" fill="#8B98A8" font-family="Consolas,monospace" font-size="10" font-weight="500">APIs, integrations &amp; systems</text>
+<defs><linearGradient id="shine-13" gradientUnits="userSpaceOnUse" x1="205" x2="365">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-2.47s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="285" y="345" width="94" height="29" rx="7" fill="#8DDD97" fill-opacity=".045" stroke="#8DDD97" stroke-opacity=".25" />
+<text x="298" y="365" fill="#8DDD97" font-family="Consolas,monospace" font-size="16" font-weight="600">Node.js</text>
+<text x="298" y="365" fill="url(#shine-13)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Node.js</text>
+<defs><linearGradient id="shine-14" gradientUnits="userSpaceOnUse" x1="308" x2="468">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-2.66s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="388" y="345" width="84" height="29" rx="7" fill="#FF83A4" fill-opacity=".045" stroke="#FF83A4" stroke-opacity=".25" />
+<text x="401" y="365" fill="#FF83A4" font-family="Consolas,monospace" font-size="16" font-weight="600">NestJS</text>
+<text x="401" y="365" fill="url(#shine-14)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">NestJS</text>
+<defs><linearGradient id="shine-15" gradientUnits="userSpaceOnUse" x1="401" x2="561">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-2.85s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="481" y="345" width="94" height="29" rx="7" fill="#D6E3ED" fill-opacity=".045" stroke="#D6E3ED" stroke-opacity=".25" />
+<text x="494" y="365" fill="#D6E3ED" font-family="Consolas,monospace" font-size="16" font-weight="600">Express</text>
+<text x="494" y="365" fill="url(#shine-15)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Express</text>
+<defs><linearGradient id="shine-16" gradientUnits="userSpaceOnUse" x1="504" x2="664">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-3.04s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="584" y="345" width="84" height="29" rx="7" fill="#D4B1FF" fill-opacity=".045" stroke="#D4B1FF" stroke-opacity=".25" />
+<text x="597" y="365" fill="#D4B1FF" font-family="Consolas,monospace" font-size="16" font-weight="600">Elysia</text>
+<text x="597" y="365" fill="url(#shine-16)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Elysia</text>
+<defs><linearGradient id="shine-17" gradientUnits="userSpaceOnUse" x1="597" x2="757">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-3.23s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="677" y="345" width="113" height="29" rx="7" fill="#7DE9E9" fill-opacity=".045" stroke="#7DE9E9" stroke-opacity=".25" />
+<text x="690" y="365" fill="#7DE9E9" font-family="Consolas,monospace" font-size="16" font-weight="600">REST APIs</text>
+<text x="690" y="365" fill="url(#shine-17)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">REST APIs</text>
+<defs><linearGradient id="shine-18" gradientUnits="userSpaceOnUse" x1="719" x2="879">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-3.42s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="799" y="345" width="171" height="29" rx="7" fill="#B1E792" fill-opacity=".045" stroke="#B1E792" stroke-opacity=".25" />
+<text x="812" y="365" fill="#B1E792" font-family="Consolas,monospace" font-size="16" font-weight="600">OpenAPI/Swagger</text>
+<text x="812" y="365" fill="url(#shine-18)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">OpenAPI/Swagger</text>
+<defs><linearGradient id="shine-19" gradientUnits="userSpaceOnUse" x1="205" x2="365">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-3.61s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="285" y="383" width="122" height="29" rx="7" fill="#A1C4FF" fill-opacity=".045" stroke="#A1C4FF" stroke-opacity=".25" />
+<text x="298" y="403" fill="#A1C4FF" font-family="Consolas,monospace" font-size="16" font-weight="600">WebSockets</text>
+<text x="298" y="403" fill="url(#shine-19)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">WebSockets</text>
+<defs><linearGradient id="shine-20" gradientUnits="userSpaceOnUse" x1="336" x2="496">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-3.80s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="416" y="383" width="84" height="29" rx="7" fill="#FFBD86" fill-opacity=".045" stroke="#FFBD86" stroke-opacity=".25" />
+<text x="429" y="403" fill="#FFBD86" font-family="Consolas,monospace" font-size="16" font-weight="600">BullMQ</text>
+<text x="429" y="403" fill="url(#shine-20)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">BullMQ</text>
+<path d="M44 444H970" stroke="#263246" stroke-opacity=".65" />
+<circle cx="44" cy="444" r="2" fill="#B9A1FF" class="stack-moving">
+<animate attributeName="cx" values="44;970;970" keyTimes="0;.7;1" dur="10s" begin="-3.2s" repeatCount="indefinite" />
+<animate attributeName="opacity" values="0;.7;0" dur="10s" repeatCount="indefinite" />
+</circle>
+<defs><linearGradient id="category-3"><stop stop-color="#FFCA80" /><stop offset="1" stop-color="#E5FFFF" /></linearGradient></defs>
+<rect x="29" y="470" width="3" height="60" rx="1.5" fill="#FFCA80" opacity=".75" />
+<text x="44" y="482" fill="#FFCA80" font-family="Consolas,monospace" font-size="11" font-weight="700">04</text>
+<text x="44" y="507" fill="url(#category-3)" font-family="Consolas,monospace" font-size="13" font-weight="700">DATA / CLOUD / SECURITY</text>
+<text x="44" y="529" fill="#8B98A8" font-family="Consolas,monospace" font-size="10" font-weight="500">Storage, infrastructure &amp; trust</text>
+<defs><linearGradient id="shine-21" gradientUnits="userSpaceOnUse" x1="205" x2="365">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-3.99s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="285" y="465" width="122" height="29" rx="7" fill="#8FBDEB" fill-opacity=".045" stroke="#8FBDEB" stroke-opacity=".25" />
+<text x="298" y="485" fill="#8FBDEB" font-family="Consolas,monospace" font-size="16" font-weight="600">PostgreSQL</text>
+<text x="298" y="485" fill="url(#shine-21)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">PostgreSQL</text>
+<defs><linearGradient id="shine-22" gradientUnits="userSpaceOnUse" x1="336" x2="496">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-4.18s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="416" y="465" width="74" height="29" rx="7" fill="#FFCA80" fill-opacity=".045" stroke="#FFCA80" stroke-opacity=".25" />
+<text x="429" y="485" fill="#FFCA80" font-family="Consolas,monospace" font-size="16" font-weight="600">MySQL</text>
+<text x="429" y="485" fill="url(#shine-22)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">MySQL</text>
+<defs><linearGradient id="shine-23" gradientUnits="userSpaceOnUse" x1="419" x2="579">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-4.37s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="499" y="465" width="84" height="29" rx="7" fill="#A4D6E8" fill-opacity=".045" stroke="#A4D6E8" stroke-opacity=".25" />
+<text x="512" y="485" fill="#A4D6E8" font-family="Consolas,monospace" font-size="16" font-weight="600">Prisma</text>
+<text x="512" y="485" fill="url(#shine-23)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Prisma</text>
+<defs><linearGradient id="shine-24" gradientUnits="userSpaceOnUse" x1="512" x2="672">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-4.56s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="592" y="465" width="74" height="29" rx="7" fill="#FF9292" fill-opacity=".045" stroke="#FF9292" stroke-opacity=".25" />
+<text x="605" y="485" fill="#FF9292" font-family="Consolas,monospace" font-size="16" font-weight="600">Redis</text>
+<text x="605" y="485" fill="url(#shine-24)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Redis</text>
+<defs><linearGradient id="shine-25" gradientUnits="userSpaceOnUse" x1="595" x2="755">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-4.75s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="675" y="465" width="94" height="29" rx="7" fill="#FFBD69" fill-opacity=".045" stroke="#FFBD69" stroke-opacity=".25" />
+<text x="688" y="485" fill="#FFBD69" font-family="Consolas,monospace" font-size="16" font-weight="600">AWS EC2</text>
+<text x="688" y="485" fill="url(#shine-25)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">AWS EC2</text>
+<defs><linearGradient id="shine-26" gradientUnits="userSpaceOnUse" x1="698" x2="858">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-4.94s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="778" y="465" width="84" height="29" rx="7" fill="#FFBD69" fill-opacity=".045" stroke="#FFBD69" stroke-opacity=".25" />
+<text x="791" y="485" fill="#FFBD69" font-family="Consolas,monospace" font-size="16" font-weight="600">AWS S3</text>
+<text x="791" y="485" fill="url(#shine-26)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">AWS S3</text>
+<defs><linearGradient id="shine-27" gradientUnits="userSpaceOnUse" x1="791" x2="951">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-5.13s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="871" y="465" width="84" height="29" rx="7" fill="#72C6FF" fill-opacity=".045" stroke="#72C6FF" stroke-opacity=".25" />
+<text x="884" y="485" fill="#72C6FF" font-family="Consolas,monospace" font-size="16" font-weight="600">Docker</text>
+<text x="884" y="485" fill="url(#shine-27)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Docker</text>
+<defs><linearGradient id="shine-28" gradientUnits="userSpaceOnUse" x1="205" x2="365">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-5.32s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="285" y="503" width="55" height="29" rx="7" fill="#FF9CE0" fill-opacity=".045" stroke="#FF9CE0" stroke-opacity=".25" />
+<text x="298" y="523" fill="#FF9CE0" font-family="Consolas,monospace" font-size="16" font-weight="600">JWT</text>
+<text x="298" y="523" fill="url(#shine-28)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">JWT</text>
+<defs><linearGradient id="shine-29" gradientUnits="userSpaceOnUse" x1="269" x2="429">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-5.51s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="349" y="503" width="161" height="29" rx="7" fill="#8CE5C1" fill-opacity=".045" stroke="#8CE5C1" stroke-opacity=".25" />
+<text x="362" y="523" fill="#8CE5C1" font-family="Consolas,monospace" font-size="16" font-weight="600">Authentication</text>
+<text x="362" y="523" fill="url(#shine-29)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Authentication</text>
+<defs><linearGradient id="shine-30" gradientUnits="userSpaceOnUse" x1="439" x2="599">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-5.70s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="519" y="503" width="122" height="29" rx="7" fill="#BEA2FF" fill-opacity=".045" stroke="#BEA2FF" stroke-opacity=".25" />
+<text x="532" y="523" fill="#BEA2FF" font-family="Consolas,monospace" font-size="16" font-weight="600">Encryption</text>
+<text x="532" y="523" fill="url(#shine-30)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Encryption</text>
+<path d="M44 564H970" stroke="#263246" stroke-opacity=".65" />
+<circle cx="44" cy="564" r="2" fill="#FFCA80" class="stack-moving">
+<animate attributeName="cx" values="44;970;970" keyTimes="0;.7;1" dur="10s" begin="-4.800000000000001s" repeatCount="indefinite" />
+<animate attributeName="opacity" values="0;.7;0" dur="10s" repeatCount="indefinite" />
+</circle>
+<defs><linearGradient id="category-4"><stop stop-color="#82E4B8" /><stop offset="1" stop-color="#E5FFFF" /></linearGradient></defs>
+<rect x="29" y="590" width="3" height="60" rx="1.5" fill="#82E4B8" opacity=".75" />
+<text x="44" y="602" fill="#82E4B8" font-family="Consolas,monospace" font-size="11" font-weight="700">05</text>
+<text x="44" y="627" fill="url(#category-4)" font-family="Consolas,monospace" font-size="13" font-weight="700">TOOLS / PRACTICES</text>
+<text x="44" y="649" fill="#8B98A8" font-family="Consolas,monospace" font-size="10" font-weight="500">Build, test &amp; deliver</text>
+<defs><linearGradient id="shine-31" gradientUnits="userSpaceOnUse" x1="205" x2="365">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-5.89s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="285" y="585" width="55" height="29" rx="7" fill="#FF9A83" fill-opacity=".045" stroke="#FF9A83" stroke-opacity=".25" />
+<text x="298" y="605" fill="#FF9A83" font-family="Consolas,monospace" font-size="16" font-weight="600">Git</text>
+<text x="298" y="605" fill="url(#shine-31)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Git</text>
+<defs><linearGradient id="shine-32" gradientUnits="userSpaceOnUse" x1="269" x2="429">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-6.08s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="349" y="585" width="161" height="29" rx="7" fill="#93BAFF" fill-opacity=".045" stroke="#93BAFF" stroke-opacity=".25" />
+<text x="362" y="605" fill="#93BAFF" font-family="Consolas,monospace" font-size="16" font-weight="600">GitHub Actions</text>
+<text x="362" y="605" fill="url(#shine-32)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">GitHub Actions</text>
+<defs><linearGradient id="shine-33" gradientUnits="userSpaceOnUse" x1="439" x2="599">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-6.27s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="519" y="585" width="65" height="29" rx="7" fill="#FF9CAE" fill-opacity=".045" stroke="#FF9CAE" stroke-opacity=".25" />
+<text x="532" y="605" fill="#FF9CAE" font-family="Consolas,monospace" font-size="16" font-weight="600">Jest</text>
+<text x="532" y="605" fill="url(#shine-33)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Jest</text>
+<defs><linearGradient id="shine-34" gradientUnits="userSpaceOnUse" x1="513" x2="673">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-6.46s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="593" y="585" width="122" height="29" rx="7" fill="#9AE6A5" fill-opacity=".045" stroke="#9AE6A5" stroke-opacity=".25" />
+<text x="606" y="605" fill="#9AE6A5" font-family="Consolas,monospace" font-size="16" font-weight="600">Playwright</text>
+<text x="606" y="605" fill="url(#shine-34)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Playwright</text>
+<defs><linearGradient id="shine-35" gradientUnits="userSpaceOnUse" x1="644" x2="804">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-6.65s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="724" y="585" width="65" height="29" rx="7" fill="#89B4FF" fill-opacity=".045" stroke="#89B4FF" stroke-opacity=".25" />
+<text x="737" y="605" fill="#89B4FF" font-family="Consolas,monospace" font-size="16" font-weight="600">Jira</text>
+<text x="737" y="605" fill="url(#shine-35)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Jira</text>
+<defs><linearGradient id="shine-36" gradientUnits="userSpaceOnUse" x1="718" x2="878">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-6.84s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="798" y="585" width="74" height="29" rx="7" fill="#D1A3FF" fill-opacity=".045" stroke="#D1A3FF" stroke-opacity=".25" />
+<text x="811" y="605" fill="#D1A3FF" font-family="Consolas,monospace" font-size="16" font-weight="600">Figma</text>
+<text x="811" y="605" fill="url(#shine-36)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Figma</text>
+<defs><linearGradient id="shine-37" gradientUnits="userSpaceOnUse" x1="801" x2="961">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-7.03s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="881" y="585" width="74" height="29" rx="7" fill="#F6D779" fill-opacity=".045" stroke="#F6D779" stroke-opacity=".25" />
+<text x="894" y="605" fill="#F6D779" font-family="Consolas,monospace" font-size="16" font-weight="600">Linux</text>
+<text x="894" y="605" fill="url(#shine-37)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">Linux</text>
+<defs><linearGradient id="shine-38" gradientUnits="userSpaceOnUse" x1="205" x2="365">
+<stop stop-color="#FFFFFF" stop-opacity="0" /><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+<animateTransform attributeName="gradientTransform" type="translate" values="-260 0;720 0;720 0" keyTimes="0;.65;1" dur="8s" begin="-7.22s" repeatCount="indefinite" />
+</linearGradient></defs>
+<rect x="285" y="623" width="55" height="29" rx="7" fill="#81D9EF" fill-opacity=".045" stroke="#81D9EF" stroke-opacity=".25" />
+<text x="298" y="643" fill="#81D9EF" font-family="Consolas,monospace" font-size="16" font-weight="600">WSL</text>
+<text x="298" y="643" fill="url(#shine-38)" font-family="Consolas,monospace" font-size="16" font-weight="600" class="stack-moving">WSL</text>
+<g id="profile-motion-0" class="profile-motion" pointer-events="none"><g clip-path="url(#motion-clip-0)"><rect x="-170" y="1" width="170" height="2" fill="url(#motion-trail)"><animate attributeName="x" values="-170;1000.0;1000.0" dur="5s" begin="-0.0s" repeatCount="indefinite" /></rect></g><rect x="1" y="1" width="998.0" height="722.0" rx="11" fill="none" stroke="#00BFBF" stroke-width="1.1" stroke-opacity=".5" pathLength="100" stroke-dasharray="8 92"><animate attributeName="stroke-dashoffset" values="0;-100" dur="12s" begin="-0.0s" repeatCount="indefinite" /></rect></g></svg>

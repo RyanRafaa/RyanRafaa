@@ -1,0 +1,51 @@
+name: Update profile activity
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "profile/generate_activity.py"
+      - "profile/profile_motion.py"
+      - "profile/localize_profile.py"
+      - "profile/generate_trophies.py"
+      - "profile/generate_projects.py"
+      - ".github/workflows/profile-activity.yml"
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate activity SVGs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: RyanRafaa
+        run: python profile/generate_activity.py
+      - name: Verify calendar consistency
+        run: python -m unittest discover -s profile -p test_activity.py -v
+      - name: Generate custom trophies
+        env:
+          GH_USER: RyanRafaa
+        run: python profile/generate_trophies.py
+      - name: Generate additional project cards
+        run: python profile/generate_projects.py
+      - name: Translate all profile cards
+        run: python profile/localize_profile.py
+      - name: Verify translated cards
+        run: python -m unittest discover -s profile -p test_localization.py -v
+      - name: Commit generated SVGs
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add profile/*.svg profile/activity-data.json profile/trophies-data.json
+          git diff --cached --quiet || git commit -m "chore: update profile activity"
+          git push

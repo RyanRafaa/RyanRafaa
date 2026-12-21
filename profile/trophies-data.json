@@ -1,0 +1,56 @@
+{
+  "username": "RyanRafaa",
+  "source": "https://github-trophies.vercel.app/?username=RyanRafaa&theme=darkhub&column=6",
+  "fetched_at": "2026-12-21T12:01:12.566400+00:00",
+  "trophies": [
+    {
+      "name": "MultiLanguage",
+      "rank": "SECRET",
+      "subtitle": "Rainbow Lang User",
+      "value": "9pt",
+      "progress": 1.0
+    },
+    {
+      "name": "LongTimeUser",
+      "rank": "SECRET",
+      "subtitle": "Village Elder",
+      "value": "4years",
+      "progress": 1.0
+    },
+    {
+      "name": "NewUser",
+      "rank": "SECRET",
+      "subtitle": "Everything started...",
+      "value": "After 2020",
+      "progress": 1.0
+    },
+    {
+      "name": "Commits",
+      "rank": "AAA",
+      "subtitle": "Ultra Committer",
+      "value": "546pt",
+      "progress": 0.23000000000000004
+    },
+    {
+      "name": "Followers",
+      "rank": "A",
+      "subtitle": "Dynamic User",
+      "value": "20pt",
+      "progress": 0.0
+    },
+    {
+      "name": "Repositories",
+      "rank": "A",
+      "subtitle": "High Repo Creator",
+      "value": "23pt",
+      "progress": 0.3
+    },
+    {
+      "name": "Stars",
+      "rank": "B",
+      "subtitle": "Middle Star",
+      "value": "10pt",
+      "progress": 0.0
+    }
+  ]
+}

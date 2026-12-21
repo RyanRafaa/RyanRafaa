@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" role="img" aria-labelledby="footer-title footer-desc" data-profile-motion="1" xml:lang="pt-BR">
+<defs id="profile-motion-defs"><linearGradient id="motion-trail"><stop offset="0" stop-color="#00BFBF" stop-opacity="0" /><stop offset=".55" stop-color="#00BFBF" stop-opacity="0.55" /><stop offset=".85" stop-color="#7DE9E9" stop-opacity="1" /><stop offset="1" stop-color="#00BFBF" stop-opacity="0" /></linearGradient><style>@media (prefers-reduced-motion: reduce) { .profile-motion { display: none; } }</style><clipPath id="motion-clip-0"><rect x="1" y="1" width="998.0" height="178.0" rx="11" /></clipPath></defs><title id="footer-title">Obrigado pela visita.</title><desc id="footer-desc">Vamos construir algo que faça a diferença.</desc>
+<defs>
+<linearGradient id="footer-text"><stop stop-color="#E6FFFF" /><stop offset=".5" stop-color="#00BFBF" /><stop offset="1" stop-color="#7DE9E9" /></linearGradient>
+<linearGradient id="footer-wave"><stop stop-color="#00BFBF" stop-opacity="0" /><stop offset=".3" stop-color="#00BFBF" /><stop offset=".6" stop-color="#7DE9E9" /><stop offset="1" stop-color="#00BFBF" stop-opacity="0" /></linearGradient>
+<radialGradient id="footer-light" cx=".5" cy=".8" r=".7"><stop stop-color="#00BFBF" stop-opacity=".11" /><stop offset="1" stop-color="#00BFBF" stop-opacity="0" /><animate attributeName="cx" values=".2;.85;.2" dur="12s" repeatCount="indefinite" /><animate attributeName="cy" values=".15;.65;.15" dur="16s" begin="-0s" repeatCount="indefinite" /></radialGradient>
+<style>@media(prefers-reduced-motion:reduce){.footer-moving{display:none}}</style>
+</defs>
+<rect x=".5" y=".5" width="999" height="179" rx="12" fill="#11131B" stroke="#263246" />
+<rect x="1" y="1" width="998" height="178" rx="12" fill="url(#footer-light)" />
+<text x="500" y="58" text-anchor="middle" fill="url(#footer-text)" font-family="Arial,sans-serif" font-size="30" font-weight="700">Obrigado pela visita.</text>
+<text x="500" y="87" text-anchor="middle" fill="#B9D5DE" font-family="Arial,sans-serif" font-size="16">Vamos construir algo que faça a diferença.</text>
+<path d="M30 133 C150 105 235 161 350 133 S550 105 670 133 S850 161 970 133" fill="none" stroke="url(#footer-wave)" stroke-width="1.5" opacity=".2" />
+<g class="footer-moving" fill="none">
+<path d="M30 133 C150 105 235 161 350 133 S550 105 670 133 S850 161 970 133" stroke="url(#footer-wave)" stroke-width="2">
+<animate attributeName="d" values="M30 133 C150 105 235 161 350 133 S550 105 670 133 S850 161 970 133;M30 133 C150 161 235 105 350 133 S550 161 670 133 S850 105 970 133;M30 133 C150 105 235 161 350 133 S550 105 670 133 S850 161 970 133" dur="9s" repeatCount="indefinite" />
+</path>
+<path d="M30 133 C150 105 235 161 350 133 S550 105 670 133 S850 161 970 133" stroke="#7DE9E9" stroke-width="2.5" stroke-linecap="round" pathLength="100" stroke-dasharray="3 97">
+<animate attributeName="d" values="M30 133 C150 105 235 161 350 133 S550 105 670 133 S850 161 970 133;M30 133 C150 161 235 105 350 133 S550 161 670 133 S850 105 970 133;M30 133 C150 105 235 161 350 133 S550 105 670 133 S850 161 970 133" dur="9s" repeatCount="indefinite" />
+<animate attributeName="stroke-dashoffset" values="0;-100" dur="6s" repeatCount="indefinite" />
+</path>
+</g>
+<circle cx="500" cy="133" r="4" fill="#00BFBF" />
+<circle cx="500" cy="133" r="8" fill="none" stroke="#00BFBF" stroke-opacity=".45" class="footer-moving">
+<animate attributeName="r" values="6;17;6" dur="4s" repeatCount="indefinite" />
+<animate attributeName="opacity" values=".6;0;.6" dur="4s" repeatCount="indefinite" />
+</circle>
+<g id="profile-motion-0" class="profile-motion" pointer-events="none"><g clip-path="url(#motion-clip-0)"><rect x="-170" y="1" width="170" height="2" fill="url(#motion-trail)"><animate attributeName="x" values="-170;1000.0;1000.0" dur="5s" begin="-0.0s" repeatCount="indefinite" /></rect></g><rect x="1" y="1" width="998.0" height="178.0" rx="11" fill="none" stroke="#00BFBF" stroke-width="1.1" stroke-opacity=".5" pathLength="100" stroke-dasharray="8 92"><animate attributeName="stroke-dashoffset" values="0;-100" dur="12s" begin="-0.0s" repeatCount="indefinite" /></rect></g></svg>
