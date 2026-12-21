@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="34" viewBox="0 0 210 34" role="img" aria-label="DOWNLOAD RESUME" xml:lang="en">
+<rect x=".5" y=".5" width="209" height="33" rx="3" fill="#00BFBF" stroke="#7DE9E9" stroke-opacity=".4" />
+<g stroke="#07131F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M18 7h9l4 4v16H18zM27 7v5h4M24 15v8m-3-3 3 3 3-3" />
+</g>
+<text x="122" y="21" text-anchor="middle" fill="#07131F" font-family="Arial,sans-serif" font-size="12" font-weight="800" letter-spacing=".8">DOWNLOAD RESUME</text>
+</svg>

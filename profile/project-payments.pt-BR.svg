@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="430" viewBox="0 0 430 430" role="img" aria-labelledby="project-title project-desc" data-profile-motion="1" xml:lang="pt-BR">
+<defs id="profile-motion-defs"><linearGradient id="motion-trail"><stop offset="0" stop-color="#00BFBF" stop-opacity="0" /><stop offset=".55" stop-color="#00BFBF" stop-opacity="0.55" /><stop offset=".85" stop-color="#7DE9E9" stop-opacity="1" /><stop offset="1" stop-color="#00BFBF" stop-opacity="0" /></linearGradient><style>@media (prefers-reduced-motion: reduce) { .profile-motion { display: none; } }</style><clipPath id="motion-clip-0"><rect x="1" y="1" width="428.0" height="428.0" rx="11" /></clipPath></defs><title id="project-title">Plataforma de pagamentos</title>
+<desc id="project-desc">Plataforma de pagamentos integrada ao Banco do Brasil e à Asaas, preparada para novos provedores, com interface Next.js, webhooks, filas Redis e BullMQ, registros no Graylog, métricas, idempotência e controle de concorrência.</desc>
+<defs><linearGradient id="t"><stop stop-color="#00BFBF" stop-opacity="0" /><stop offset=".5" stop-color="#00BFBF" /><stop offset="1" stop-color="#00BFBF" stop-opacity="0" /><animate attributeName="x1" values="0;.65;0" dur="8s" begin="-0s" repeatCount="indefinite" /><animate attributeName="x2" values="1;.25;1" dur="8s" begin="-0s" repeatCount="indefinite" /></linearGradient>
+<radialGradient id="g" cx="1" cy="0" r=".9"><stop stop-color="#00BFBF" stop-opacity=".14" /><stop offset="1" stop-color="#00BFBF" stop-opacity="0" /><animate attributeName="cx" values=".2;.85;.2" dur="12s" repeatCount="indefinite" /><animate attributeName="cy" values=".15;.65;.15" dur="16s" begin="-0s" repeatCount="indefinite" /></radialGradient></defs>
+<rect x=".5" y=".5" width="429" height="429" rx="12" fill="#11131B" stroke="#263246" />
+<rect x="1" y="1" width="428" height="428" rx="12" fill="url(#g)" />
+<rect x="24" y="22" width="382" height="2" fill="url(#t)" />
+<text x="24" y="59" fill="#E6F7F7" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start">Plataforma de pagamentos</text>
+<text x="24" y="90" fill="#C1D9DF" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Integrações com Banco do Brasil e Asaas.</text>
+<text x="24" y="114" fill="#C1D9DF" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Arquitetura para integrar mais provedores.</text>
+<text x="24" y="138" fill="#C1D9DF" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Interface Next.js e tratamento de webhooks.</text>
+<text x="24" y="162" fill="#C1D9DF" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Filas em segundo plano com Redis / BullMQ.</text>
+<text x="24" y="186" fill="#C1D9DF" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Idempotência e controle de concorrência.</text>
+<text x="24" y="210" fill="#C1D9DF" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Registros no Graylog e métricas operacionais.</text>
+<path d="M24 230H406" stroke="#263246" />
+<text x="24" y="256" fill="#00BFBF" font-family="Consolas,monospace" font-size="11" font-weight="700" text-anchor="start">INTEGRAÇÕES / CONFIABILIDADE</text>
+<rect x="24" y="290" width="75" height="25" rx="12.5" fill="#00BFBF" fill-opacity=".08" stroke="#00BFBF" stroke-opacity=".4" />
+<text x="61.5" y="307" fill="#00BFBF" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="middle">Next.js</text>
+<rect x="108" y="290" width="61" height="25" rx="12.5" fill="#00BFBF" fill-opacity=".08" stroke="#00BFBF" stroke-opacity=".4" />
+<text x="138.5" y="307" fill="#00BFBF" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="middle">Redis</text>
+<rect x="178" y="290" width="68" height="25" rx="12.5" fill="#00BFBF" fill-opacity=".08" stroke="#00BFBF" stroke-opacity=".4" />
+<text x="212.0" y="307" fill="#00BFBF" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="middle">BullMQ</text>
+<rect x="255" y="290" width="82" height="25" rx="12.5" fill="#00BFBF" fill-opacity=".08" stroke="#00BFBF" stroke-opacity=".4" />
+<text x="296.0" y="307" fill="#00BFBF" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="middle">Webhooks</text>
+<rect x="24" y="324" width="75" height="25" rx="12.5" fill="#00BFBF" fill-opacity=".08" stroke="#00BFBF" stroke-opacity=".4" />
+<text x="61.5" y="341" fill="#00BFBF" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="middle">Graylog</text>
+<rect x="108" y="324" width="82" height="25" rx="12.5" fill="#00BFBF" fill-opacity=".08" stroke="#00BFBF" stroke-opacity=".4" />
+<text x="149.0" y="341" fill="#00BFBF" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="middle">Métricas</text>
+<rect x="199" y="324" width="110" height="25" rx="12.5" fill="#00BFBF" fill-opacity=".08" stroke="#00BFBF" stroke-opacity=".4" />
+<text x="254.0" y="341" fill="#00BFBF" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="middle">Idempotência</text>
+<rect x="24" y="358" width="110" height="25" rx="12.5" fill="#00BFBF" fill-opacity=".08" stroke="#00BFBF" stroke-opacity=".4" />
+<text x="79.0" y="375" fill="#00BFBF" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="middle">Concorrência</text>
+<g id="profile-motion-0" class="profile-motion" pointer-events="none"><g clip-path="url(#motion-clip-0)"><rect x="-129.0" y="1" width="129.0" height="2" fill="url(#motion-trail)"><animate attributeName="x" values="-129.0;430.0;430.0" dur="5s" begin="-0.0s" repeatCount="indefinite" /></rect></g><rect x="1" y="1" width="428.0" height="428.0" rx="11" fill="none" stroke="#00BFBF" stroke-width="1.1" stroke-opacity=".5" pathLength="100" stroke-dasharray="8 92"><animate attributeName="stroke-dashoffset" values="0;-100" dur="12s" begin="-0.0s" repeatCount="indefinite" /></rect></g></svg>

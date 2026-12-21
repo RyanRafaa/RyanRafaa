@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="330" viewBox="0 0 430 330" role="img" aria-labelledby="project-title project-desc" data-profile-motion="1" xml:lang="en">
+<defs id="profile-motion-defs"><linearGradient id="motion-trail"><stop offset="0" stop-color="#00BFBF" stop-opacity="0" /><stop offset=".55" stop-color="#00BFBF" stop-opacity="0.55" /><stop offset=".85" stop-color="#7DE9E9" stop-opacity="1" /><stop offset="1" stop-color="#00BFBF" stop-opacity="0" /></linearGradient><style>@media (prefers-reduced-motion: reduce) { .profile-motion { display: none; } }</style><clipPath id="motion-clip-0"><rect x="1" y="1" width="428.0" height="328.0" rx="11" /></clipPath></defs><title id="project-title">CS Case-Opening Lab</title>
+<desc id="project-desc">Personal study project exploring Counter-Strike case openings, probability models, payout logic, house edge and player-win scenarios.</desc>
+<defs><linearGradient id="t"><stop stop-color="#B9A1FF" stop-opacity="0" /><stop offset=".5" stop-color="#B9A1FF" /><stop offset="1" stop-color="#B9A1FF" stop-opacity="0" /><animate attributeName="x1" values="0;.65;0" dur="8s" begin="-0s" repeatCount="indefinite" /><animate attributeName="x2" values="1;.25;1" dur="8s" begin="-0s" repeatCount="indefinite" /></linearGradient>
+<radialGradient id="g" cx="1" cy="0" r=".9"><stop stop-color="#B9A1FF" stop-opacity=".14" /><stop offset="1" stop-color="#B9A1FF" stop-opacity="0" /><animate attributeName="cx" values=".2;.85;.2" dur="12s" repeatCount="indefinite" /><animate attributeName="cy" values=".15;.65;.15" dur="16s" begin="-0s" repeatCount="indefinite" /></radialGradient></defs>
+<rect x=".5" y=".5" width="429" height="329" rx="12" fill="#11131B" stroke="#263246" />
+<rect x="1" y="1" width="428" height="328" rx="12" fill="url(#g)" />
+<rect x="24" y="22" width="382" height="2" fill="url(#t)" />
+<text x="24" y="59" fill="#E6F7F7" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start">CS Case-Opening Lab</text>
+<text x="24" y="90" fill="#C1D9DF" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Casino-style case-opening simulation.</text>
+<text x="24" y="115" fill="#C1D9DF" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Probability models and payout logic.</text>
+<text x="24" y="140" fill="#C1D9DF" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">House edge and player-win scenarios.</text>
+<path d="M24 161H406" stroke="#263246" />
+<text x="24" y="187" fill="#B9A1FF" font-family="Consolas,monospace" font-size="11" font-weight="700" text-anchor="start">PERSONAL STUDY</text>
+<rect x="24" y="224" width="124" height="25" rx="12.5" fill="#B9A1FF" fill-opacity=".08" stroke="#B9A1FF" stroke-opacity=".4" />
+<text x="86.0" y="241" fill="#B9A1FF" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="middle">Probabilities</text>
+<rect x="157" y="224" width="110" height="25" rx="12.5" fill="#B9A1FF" fill-opacity=".08" stroke="#B9A1FF" stroke-opacity=".4" />
+<text x="212.0" y="241" fill="#B9A1FF" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="middle">Payout logic</text>
+<rect x="276" y="224" width="124" height="25" rx="12.5" fill="#B9A1FF" fill-opacity=".08" stroke="#B9A1FF" stroke-opacity=".4" />
+<text x="338.0" y="241" fill="#B9A1FF" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="middle">House edge</text>
+<rect x="24" y="258" width="96" height="25" rx="12.5" fill="#B9A1FF" fill-opacity=".08" stroke="#B9A1FF" stroke-opacity=".4" />
+<text x="72.0" y="275" fill="#B9A1FF" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="middle">Simulation</text>
+<g id="profile-motion-0" class="profile-motion" pointer-events="none"><g clip-path="url(#motion-clip-0)"><rect x="-129.0" y="1" width="129.0" height="2" fill="url(#motion-trail)"><animate attributeName="x" values="-129.0;430.0;430.0" dur="5s" begin="-0.0s" repeatCount="indefinite" /></rect></g><rect x="1" y="1" width="428.0" height="328.0" rx="11" fill="none" stroke="#00BFBF" stroke-width="1.1" stroke-opacity=".5" pathLength="100" stroke-dasharray="8 92"><animate attributeName="stroke-dashoffset" values="0;-100" dur="12s" begin="-0.0s" repeatCount="indefinite" /></rect></g></svg>
